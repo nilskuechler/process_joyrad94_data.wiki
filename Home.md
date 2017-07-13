@@ -20,3 +20,6 @@ uncompressed spectra, as shown above, are processed using [radar_moments_from_sp
 
 ![](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/documentation_plots/radar_moments_from_spectra.jpg)
 
+finally, the noise floor is subtracted from the final peak from which spectral moments are calculated.
+
+https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/documentation_plots/radar_moments_from_spectra_2.jpg
