@@ -46,3 +46,5 @@ at first isolated columns are corrected by [dealias_spectra_vm_cloumn_quality_ch
 ![](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/documentation_plots/dealias_spectra_vm_column_qualitiy_check_single_columns.jpg)
 
 after the isolated columns are found, vm in each bin is compared to the adjacent (in time, i.e. j-1 and j+1) bins and are then shifted by a multiple integer k of vn so that the differences to the adjacent bins are minimized. all other spectral moments are not affected by a false selection of the main peak, as the reflectivity is just the integral of spectrum and spectral width, skewness, and kurtosis depend only on the reflectivity and the difference between each significant spectral bin to vm, which are all shifted by the same value k*vn.
+
+### [dealias_spectra_vm_cloumn_quality_check_double_columns.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_double_columns.m)
