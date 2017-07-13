@@ -34,17 +34,19 @@ after [dealias_spectra.m](https://github.com/nilskuechler/process_joysrad94_data
 
 ![](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/documentation_plots/dealias_spectra_vm_column_qualitiy_check.jpg)
 
-several processing steps are executed consecutively to correct wrongly dealiased data. 
-### [dealias_spectra_vm_cloumn_quality_check_single_columns.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_single_columns.m)
+several processing steps are executed consecutively to correct wrongly dealiased data. the following functions are executed consecutively and are based on the same principle:
+1. [dealias_spectra_vm_cloumn_quality_check_single_columns.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_single_columns.m)
+2. [dealias_spectra_vm_cloumn_quality_check_double_columns.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_double_columns.m)
+3. [dealias_spectra_vm_cloumn_quality_check_all_columns.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_all_columns.m)
+
 at first isolated columns are corrected by [dealias_spectra_vm_cloumn_quality_check_single_columns.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_single_columns.m) conducting the following steps (also illustrated in figure below):
 
 * for each data point P(i,j) (i = range_index, j = time_index) determine the difference to its successive point in time P(i,j+1), i.e. D(i,j) = P(i,j+1) - P(i,j)
 * calculate the absolute value of the mean difference at each time index j, i.e. DM(j) = abs( mean( D(:,j) ) ) (blue line in figure below)
 * identify all values (yellow crosses) which are above the peak noise (after Hildebrand-Sekon) of this signal (red line)
-* find all blocks with consecutive values above peak noise; the second index of each blocks corresponds to an isolated column (purple circles)
+* find all blocks with consecutive values above peak noise
+* the final step in functions 1-3 above is slightly different: 1. identifies and corrects isolated wrongly dealiased columns (purple circles) 2. identifies and corrects isolated blocks of two columns that are wrongly dealiased. 3. corrects first peak of the time series and then starts repeats the procedure until all peaks are below peak noise level or some empirical thresholds are exceeded
 
 ![](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/documentation_plots/dealias_spectra_vm_column_qualitiy_check_single_columns.jpg)
 
 after the isolated columns are found, vm in each bin is compared to the adjacent (in time, i.e. j-1 and j+1) bins and are then shifted by a multiple integer k of vn so that the differences to the adjacent bins are minimized. all other spectral moments are not affected by a false selection of the main peak, as the reflectivity is just the integral of spectrum and spectral width, skewness, and kurtosis depend only on the reflectivity and the difference between each significant spectral bin to vm, which are all shifted by the same value k*vn.
-
-### [dealias_spectra_vm_cloumn_quality_check_double_columns.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_double_columns.m)
