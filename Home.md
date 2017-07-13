@@ -34,7 +34,9 @@ after [dealias_spectra.m](https://github.com/nilskuechler/process_joysrad94_data
 
 ![](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/documentation_plots/dealias_spectra_vm_column_qualitiy_check.jpg)
 
-several processing steps are executed consecutively to correct wrongly dealiased data. at first isolated columns are corrected by [dealias_spectra_vm_cloumn_quality_check_single_columns.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_single_columns.m) conducting the following steps (also illustrated in figure below):
+several processing steps are executed consecutively to correct wrongly dealiased data. 
+### [dealias_spectra_vm_cloumn_quality_check_single_columns.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_single_columns.m)
+at first isolated columns are corrected by [dealias_spectra_vm_cloumn_quality_check_single_columns.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_single_columns.m) conducting the following steps (also illustrated in figure below):
 
 * for each data point P(i,j) (i = range_index, j = time_index) determine the difference to its successive point in time P(i,j+1), i.e. D(i,j) = P(i,j+1) - P(i,j)
 * calculate the absolute value of the mean difference at each time index j, i.e. DM(j) = abs( mean( D(:,j) ) ) (blue line in figure below)
