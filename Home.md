@@ -1,9 +1,11 @@
 #  Welcome to the process_joysrad94_data wiki!
 In the following the main steps of the code are explained in more detail. minor functions are not part of this wiki, but can be checked in the source code instead.
 
-_[dealias_spectra_check_aliasing.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_check_aliasing.m)_ checks if aliasing into lower or upper bin occurred by checking if the number of bins exceeding the mean noise level at one of the boundaries equals 5 % of the number of velocity bins (signal that is indicated in red on r.h.s):
+_[dealias_spectra_check_aliasing.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_check_aliasing.m)_ checks if aliasing into lower or upper bin occurred by checking if the number of bins exceeding the mean noise level at one of the boundaries equals 5 % of the number of velocity bins (Nfft) (signal that is indicated in red on r.h.s):
 ![](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/documentation_plots/example_plot_dealias_spectra_check_aliasing.jpg)
 
 if aliasing is detected the spectrum will be dealiased by _[dealias_spectra_concetenate_spectra.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_concetenate_spectra.m)_ concatenating the considered spectrum with adjacent spectra:
 ![](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/documentation_plots/dealias_spectra_concetenate_spectra.jpg)
 
+the final spectrum is determined by looking for the maximum in the spectra chain which is closest to an initial guest velocity. the initial guess velocity is taken from an adjacent bin that has already been dealiased. if no guess velocity is available, the maximum closest to 0 m/s will be used. In the final step the spectrum is centered so that the contributions of the neighboring range gates are minimized. Therefore the center of the spectrum is shifted within ±0.25*Nfft until the minimum sum of the first and last spectral entries is found.
+![](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/documentation_plots/dealias_spectra_determine_final_spectrum.jpg)
