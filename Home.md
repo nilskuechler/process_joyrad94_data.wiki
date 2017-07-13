@@ -53,5 +53,5 @@ when the wrongly dealiased columns are found, vm in each bin is compared to the 
 
 the final check is performed by (4) [dealias_spectra_vm_cloumn_quality_check_mean_column_values.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_mean_column_values.m) which compares the mean of vm for each column to the mean values of its adjacent columns. if the difference exceeds an empirical thresholds, the column is corrected as explained in the paragraph above.
 
-the figure below shows the resulting corrections
+the figure below shows the resulting corrections. the correction works in most of the cases, however, can also fail or correct actual "correct" columns. nevertheless, the latter is rarely the case. especially in very turbulent cases, such as shown here, the procedure might fail. the corrections are stored in the variable "MinVel_Correction" in the netcdf files, so that they can be reversed in case systematic errors will be found at some point.
 ![](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/documentation_plots/dealias_spectra_vm_column_qualitiy_check_2.jpg)
