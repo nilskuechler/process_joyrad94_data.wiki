@@ -57,7 +57,18 @@ the figure below shows the resulting corrections. the correction works in most o
 ![](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/documentation_plots/dealias_spectra_vm_column_qualitiy_check_2.jpg)
 
 # function dependencies
-* [call_process_joyrad94_data.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/call_process_joyrad94_data.m)
-    * [process_joyrad94_data.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/process_joyrad94_data.m)
-        * [read_write/read_netcdf_v1.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/read_write/read_netcdf_v1.m)
-        * 
+* [process_joyrad94_data/call_process_joyrad94_data.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/call_process_joyrad94_data.m)
+    * [process_joyrad94_data/process_joyrad94_data.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/process_joyrad94_data.m)
+        * [process_joyrad94_data/read_write/read_netcdf_v1.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/read_write/read_netcdf_v1.m)
+        * [process_joyrad94_data/read_write/read_lv1_v1.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/read_write/read_lv1_v1.m)
+        * [process_joyrad94_data/read_write/read_lv0_v2.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/read_write/read_lv0_v2.m)
+        * [process_joyrad94_data/read_write/read_lv1_v2.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/read_write/read_lv1_v2.m)
+        * [process_joyrad94_data/dealias_spectra/dealias_spectra.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra.m)
+            * [process_joyrad94_data/dealias_spectra/dealias_spectra_varargin_check.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_varargin_check.m)
+            * [process_joyrad94_data/dealias_spectra/dealias_spectra_get_range_index.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_get_range_index.m)
+            * [process_joyrad94_data/dealias_spectra/dealias_spectra_check_aliasing.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_check_aliasing.m)
+            * [process_joyrad94_data/spike_filter/spectra_spike_filter_high_res_mode.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/spike_filter/spectra_spike_filter_high_res_mode.m)
+        * [process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_column_qualitiy_check.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_column_qualitiy_check.m)
+        * [process_joyrad94_data/radar_moments/radar_moments.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/radar_moments/radar_moments.m)
+        * [process_joyrad94_data/read_write/write_joyrad94_data_2_nc.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/read_write/write_joyrad94_data_2_nc.m)
+        * [process_joyrad94_data/read_write/write_joyrad94_data_2_nc_compact.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/read_write/write_joyrad94_data_2_nc_compact.m)
