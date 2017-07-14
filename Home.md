@@ -55,3 +55,5 @@ the final check is performed by (4) [dealias_spectra_vm_cloumn_quality_check_mea
 
 the figure below shows the resulting corrections. the correction works in most of the cases, however, can also fail or correct actual "correct" columns. nevertheless, the latter is rarely the case. especially in very turbulent cases, such as shown here, the procedure might fail. the corrections are stored in the variable "MinVel_Correction" in the netcdf files, so that they can be reversed in case systematic errors will be found at some point.
 ![](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/documentation_plots/dealias_spectra_vm_column_qualitiy_check_2.jpg)
+
+# function dependencies
