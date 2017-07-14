@@ -70,9 +70,30 @@ the figure below shows the resulting corrections. the correction works in most o
             * [process_joyrad94_data/dealias_spectra/dealias_spectra_varargin_check.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_varargin_check.m)
             * [process_joyrad94_data/dealias_spectra/dealias_spectra_get_range_index.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_get_range_index.m)
             * [process_joyrad94_data/dealias_spectra/dealias_spectra_check_aliasing.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_check_aliasing.m)
+
+                * [process_joyrad94_data/dealias_spectra/dealias_spectra_get_range_index.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_get_range_index.m)
+                * [process_joyrad94_data/radar_moments/hildebrand_sekon.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/radar_moments/hildebrand_sekon.m)
+
+
             * [process_joyrad94_data/spike_filter/spectra_spike_filter_high_res_mode.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/spike_filter/spectra_spike_filter_high_res_mode.m)
             * [process_joyrad94_data/radar_moments/radar_moments.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/radar_moments/radar_moments.m)
+
+                * [process_joyrad94_data/radar_moments/radar_moments_from_compressed_spectra.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/radar_moments/radar_moments_from_compressed_spectra.m)
+                * [process_joyrad94_data/radar_moments/radar_moments_from_compressed_spectra_and_different_chirp_seq.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/radar_moments/radar_moments_from_compressed_spectra_and_different_chirp_seq.m)
+                * [process_joyrad94_data/radar_moments/radar_moments_from_spectra.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/radar_moments/radar_moments_from_spectra.m)
+                * [process_joyrad94_data/radar_moments/radar_moments_from_spectra_and_different_chrip_seq.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/radar_moments/radar_moments_from_spectra_and_different_chrip_seq.m)
+
             * [process_joyrad94_data/dealias_spectra/dealias_spectra_find_cloud_layers.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_find_cloud_layers.m)
+
+                * [process_joyrad94_data/dealias_spectra/dealias_spectra_get_range_index.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_get_range_index.m)
+
+                * [process_joyrad94_data/radar_moments/radar_moments.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/radar_moments/radar_moments.m)
+
+                    * [process_joyrad94_data/radar_moments/radar_moments_from_compressed_spectra.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/radar_moments/radar_moments_from_compressed_spectra.m)
+                    * [process_joyrad94_data/radar_moments/radar_moments_from_compressed_spectra_and_different_chirp_seq.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/radar_moments/radar_moments_from_compressed_spectra_and_different_chirp_seq.m)
+                    * [process_joyrad94_data/radar_moments/radar_moments_from_spectra.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/radar_moments/radar_moments_from_spectra.m)
+                    * [process_joyrad94_data/radar_moments/radar_moments_from_spectra_and_different_chrip_seq.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/radar_moments/radar_moments_from_spectra_and_different_chrip_seq.m)
+
             * [process_joyrad94_data/dealias_spectra/dealias_spectra_find_nonaliased_bin.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_find_nonaliased_bin.m)
             * [process_joyrad94_data/dealias_spectra/dealias_spectra_write_tempmoments_to_finalmoments.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_write_tempmoments_to_finalmoments.m)
             * [process_joyrad94_data/dealias_spectra/dealias_spectra_from_idxA_to_idxB.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_from_idxA_to_idxB.m)
