@@ -98,19 +98,26 @@ the figure below shows the resulting corrections. the correction works in most o
             * [process_joyrad94_data/dealias_spectra/dealias_spectra_write_tempmoments_to_finalmoments.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_write_tempmoments_to_finalmoments.m)
             * [process_joyrad94_data/dealias_spectra/dealias_spectra_from_idxA_to_idxB.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_from_idxA_to_idxB.m)
 
-        * [process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_column_qualitiy_check.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_column_qualitiy_check.m)
-            * [process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_single_columns.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_single_columns.m)
-            * [process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_double_columns.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_double_columns.m)
-            * [process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_all_columns.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_all_columns.m)
-            * [process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_mean_column_values.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_mean_column_values.m)
-            * [process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_flag_data.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_flag_data.m)
-
+        * [process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_column_qualitiy_check.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_column_qualitiy_check.m)  
         * [process_joyrad94_data/radar_moments/radar_moments.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/radar_moments/radar_moments.m)
-
-            * [process_joyrad94_data/radar_moments/radar_moments_from_compressed_spectra.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/radar_moments/radar_moments_from_compressed_spectra.m)
-            * [process_joyrad94_data/radar_moments/radar_moments_from_compressed_spectra_and_different_chirp_seq.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/radar_moments/radar_moments_from_compressed_spectra_and_different_chirp_seq.m)
-            * [process_joyrad94_data/radar_moments/radar_moments_from_spectra.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/radar_moments/radar_moments_from_spectra.m)
-            * [process_joyrad94_data/radar_moments/radar_moments_from_spectra_and_different_chrip_seq.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/radar_moments/radar_moments_from_spectra_and_different_chrip_seq.m)
-
         * [process_joyrad94_data/read_write/write_joyrad94_data_2_nc.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/read_write/write_joyrad94_data_2_nc.m)
         * [process_joyrad94_data/read_write/write_joyrad94_data_2_nc_compact.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/read_write/write_joyrad94_data_2_nc_compact.m)
+
+
+
+
+* [process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_column_qualitiy_check.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_column_qualitiy_check.m)
+    * [process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_single_columns.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_single_columns.m)
+    * [process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_double_columns.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_double_columns.m)
+    * [process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_all_columns.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_all_columns.m)
+    * [process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_mean_column_values.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_mean_column_values.m)
+    * [process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_flag_data.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/dealias_spectra/dealias_spectra_vm_column_quality_check/dealias_spectra_vm_cloumn_quality_check_flag_data.m)
+
+
+
+
+* [process_joyrad94_data/radar_moments/radar_moments.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/radar_moments/radar_moments.m)
+    * [process_joyrad94_data/radar_moments/radar_moments_from_compressed_spectra.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/radar_moments/radar_moments_from_compressed_spectra.m)
+    * [process_joyrad94_data/radar_moments/radar_moments_from_compressed_spectra_and_different_chirp_seq.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/radar_moments/radar_moments_from_compressed_spectra_and_different_chirp_seq.m)
+    * [process_joyrad94_data/radar_moments/radar_moments_from_spectra.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/radar_moments/radar_moments_from_spectra.m)
+    * [process_joyrad94_data/radar_moments/radar_moments_from_spectra_and_different_chrip_seq.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/radar_moments/radar_moments_from_spectra_and_different_chrip_seq.m)
