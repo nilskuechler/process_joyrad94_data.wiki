@@ -58,4 +58,5 @@ the figure below shows the resulting corrections. the correction works in most o
 
 # function dependencies
 * [call_process_joyrad94_data.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/call_process_joyrad94_data.m)
-    * sdgsdfs
+    * [process_joyrad94_data.m](https://github.com/nilskuechler/process_joysrad94_data/blob/master/process_joyrad94_data/process_joyrad94_data.m)
+        * asdsad
